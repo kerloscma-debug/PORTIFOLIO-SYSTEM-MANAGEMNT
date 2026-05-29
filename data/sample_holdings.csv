@@ -1,0 +1,6 @@
+ticker,quantity,avg_cost,target_weight
+AAPL,50,150.00,20
+MSFT,30,300.00,20
+NVDA,40,400.00,25
+SPY,25,420.00,20
+XLV,60,130.00,15

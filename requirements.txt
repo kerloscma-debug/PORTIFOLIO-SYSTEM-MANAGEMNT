@@ -1,0 +1,10 @@
+streamlit>=1.40,<2.0
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+plotly>=5.20
+requests>=2.31
+python-dotenv>=1.0
+streamlit-autorefresh>=1.0.1
